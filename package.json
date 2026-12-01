@@ -1,0 +1,10 @@
+{
+  "name": "hungama-agreement-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hungama Artist Aloud Agreement Generator - Local Host Server",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
